@@ -1,1 +1,1 @@
-Welcome to the homeassistant wiki!
+I'm going to dump here random how-tos (mainly for myself)

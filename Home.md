@@ -1,5 +1,3 @@
-# Home automation and related stuff
-
 The plan is to dump here random HOW-TOs
 
 ## Contents

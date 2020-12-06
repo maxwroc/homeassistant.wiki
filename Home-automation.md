@@ -1,0 +1,1 @@
+I'm going to dump here random how-tos (mainly for myself)

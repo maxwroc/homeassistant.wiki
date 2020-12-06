@@ -24,14 +24,23 @@ You will be prompted to type the password
 ### Updating the config
 
 * In `auth_param` section
+
   `auth_param basic program /usr/lib/squid/basic_ncsa_auth /etc/squid/squid_passwd`
+
 * At the bottom of ACL section
+
   `acl ncsa_users proxy_auth REQUIRED`
+
 * At the top of `http_access` section
+
   `http_access allow ncsa_users`
+
 * Change port of needed
+
   `http_port 8888`
+
 * Hide original IP
+
   `forwarded_for off`
 
 ### Done

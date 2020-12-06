@@ -6,7 +6,7 @@ I think it is a good practice to switch to different user account and get rid of
 sudo adduser max
 ```
 
-If you were not prompted for the password
+If you were not prompted for the password or if you want to change it later
 
 ```
 sudo passwd max

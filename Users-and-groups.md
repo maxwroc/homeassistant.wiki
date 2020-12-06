@@ -18,6 +18,14 @@ Adding user to sudo group
 sudo usermod -aG sudo max
 ```
 
+### Deleting user
+
+```
+sudo userdel -r pi
+```
+
+The `r` flag causes deletion of home dir and mail spool
+
 ### Adding group
 
 Adding this just for reference

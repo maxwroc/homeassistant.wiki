@@ -1,4 +1,6 @@
-The plan is to dump here random HOW-TOs
+The plan is to dump here random HOW-TOs. 
+
+Like it? -> Star it!
 
 ## Contents
 

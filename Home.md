@@ -17,3 +17,5 @@ Like it? -> Star it!
 2. Home assistant
 
    2.1. [Sensor min/max value](https://github.com/maxwroc/homeassistant/wiki/Sensor-min-max-value)
+
+   2.2. [Filtering out invalid sensor values](https://github.com/maxwroc/homeassistant/wiki/Filtering-out-invalid-sensor-values-(spikes))

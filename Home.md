@@ -11,3 +11,7 @@ The plan is to dump here random HOW-TOs
    1.3. [Installing Samba](https://github.com/maxwroc/homeassistant/wiki/Samba-installation)
 
    1.4. [Installing Squid](https://github.com/maxwroc/homeassistant/wiki/Squid-installation) - http proxy with authentication
+
+2. Home assistant
+
+   2.1. [Sensor min/max value](https://github.com/maxwroc/homeassistant/wiki/Sensor-min-max-value)

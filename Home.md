@@ -10,6 +10,8 @@ Like it? -> Star it!
 
    1.2. [Filtering out invalid sensor values](https://github.com/maxwroc/homeassistant/wiki/Filtering-out-invalid-sensor-values-(spikes))
 
+   1.3  [Packages - all related configs in one place/file](https://github.com/maxwroc/homeassistant/wiki/Packages)
+
 2. Raspberry Pi (new box)
 
    2.1. [Users and groups](https://github.com/maxwroc/homeassistant/wiki/Users-and-groups)
